@@ -1,4 +1,4 @@
-touch a '!' '/' '"'
+touch a '!' '\' '"'
 mkdir -p ''
 cp '!' '`'
 
