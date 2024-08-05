@@ -1,6 +1,6 @@
 touch a '!' '/' '"'
 mkdir -p ''
-cp '!' ''
+cp '!' '`'
 
 if [ "$MOVE_A" = "yes" ]; then
     mv a '`'
