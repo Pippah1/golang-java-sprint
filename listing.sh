@@ -1,1 +1,1 @@
-grep -w 'not' hay.txt | wc -l
+ls -A
