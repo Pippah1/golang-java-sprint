@@ -1,5 +1,5 @@
-touch a, !, \, "
-mkdir `
+touch a '!' '\' '"'
+mkdir '`'
 cp ! sprint `
 if{MOVE_A=$yes; then mv a /`}
-elif{MOVE_A=$no}
+    elif{MOVE_A=$no}
