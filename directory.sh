@@ -1,4 +1,4 @@
-cd /home/pippah/sprint/theDirectory/left/down/beginning
+cd theDirectory/left/down/beginning
 cat README
 
 pwd
