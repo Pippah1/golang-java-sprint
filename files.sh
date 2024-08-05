@@ -1,5 +1,5 @@
 touch a '!' '\' '"'
-mkdir -p ''
+mkdir -p '`'
 cp '!' '`'
 
 if [ "$MOVE_A" = "yes" ]; then
