@@ -1,4 +1,4 @@
-touch a ! \ "
+touch a, !, \, "
 mkdir `
 cp ! sprint `
 if{MOVE_A=$yes; then mv a /`}
