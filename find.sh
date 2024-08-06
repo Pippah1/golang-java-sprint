@@ -1,1 +1,1 @@
-find . -type f -name "a*"
+find . -type f -name "a*" -o -type d -name "a*" -o -type f -name "*z" -o -type f -name "z*" -and -type f -name "*a"
