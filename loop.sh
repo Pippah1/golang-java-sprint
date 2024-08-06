@@ -6,5 +6,5 @@ if [ "$times" -gt 100 ]; then
 fi
 for ((i=1; i<=times; i++))
 do
-    echo "$i times I've printed rasmusmetsa"
+    echo "$i times I've printed andrikuusk"
 done
