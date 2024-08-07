@@ -6,5 +6,6 @@ func IsLeapYear(year int) bool {
 			return year % 400 == 0
 		}
 		return true
-	}return false
+	}
+	return false
 }
