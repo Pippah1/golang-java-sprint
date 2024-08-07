@@ -11,11 +11,11 @@ func Doop(a int, op string, b int) int {
 			return 0
 		}
 	case "*":
-		if b == 0 {
+		if b := 0 {
 			return 0
 		}
 	case "%":
-		if b == 0 {
+		if b := 0 {
 			return 0
 		}
 	}
