@@ -2,7 +2,7 @@ package sprint
 
 func BetweenLimits(from, to rune) string {
 	if from == to {
-		return " "
+		return ""
 	}
 	start := from
 	end := to
