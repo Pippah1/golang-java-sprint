@@ -1,5 +1,6 @@
 package sprint
-import fmt
+
+import "fmt"
 
 func IntVsFloat(i int, f float32) string {
 if i > f {
