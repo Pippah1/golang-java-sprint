@@ -10,6 +10,8 @@ func BetweenLimits(from, to rune) string {
 		start = to
 		end = from
 	}
+	result := ""
+
 	for r := start + 1; r < end; r++ {
 		result += string(r)
 	}
