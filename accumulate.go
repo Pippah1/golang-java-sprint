@@ -8,5 +8,5 @@ func Accumulate(n int) int {
 	for i := 1; i <= n; i++ {
 		sum += i
 	}
-	 return n
+	 return sum
 }
