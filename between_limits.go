@@ -7,7 +7,7 @@ func BetweenLimits(from, to rune) string {
 	var result string
 
 	for var r = from + 1; r < to {
-	return += string(r)
+	return r
 	}
 	return result
 }
