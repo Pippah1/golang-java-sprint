@@ -1,6 +1,5 @@
 package sprint
 
 func IsNegative(n int) bool {
-var myBool bool == true
-return myBool
+return n < 0
 }
