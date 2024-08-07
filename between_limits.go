@@ -1,13 +1,17 @@
 package sprint
 
 func BetweenLimits(from, to rune) string {
-	if from > to {
-        from, to = to, from
+	if from == to {
+		return " "
 	}
-	var result string
-
-	for var r = from + 1; r < to {
-	return r
+	start := from
+	end := to
+	if from > to {
+		start = to
+		end = from
+	}
+	for r := start + 1; r < end; r++ {
+		result += string(r)
 	}
 	return result
 }
