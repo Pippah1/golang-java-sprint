@@ -18,7 +18,6 @@ func Doop(a int, op string, b int) int {
 		if b == 0 {
 			return 0
 		}
-		
+	default: return 0
 	}
-default: return 0
 }
