@@ -8,16 +8,15 @@ func Combinations() string {
 		for j := i + 1; j <= 8; j++ {
 			for k := j + 1; k <= 9; k++ {
 
-				pair := fmt.Sprintf("%03d %03d", i, j)
+				triplet := fmt.Sprintf("%03d %03d", i, j)
 
 				if len(result) > 0 {
 					result += ", "
 				}
-				
-			}
 
-			result += pair
-			
+				result += triplet
+
+			}
 		}
 		
 	}
