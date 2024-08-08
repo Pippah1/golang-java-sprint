@@ -1,14 +1,19 @@
 package sprint
 
 func Countdown(n int) string {
-result := ""
-	for i := n; i >= 0; i -= 2 {
+	result := ""
 
-		if len(result) > 0 {
+	for i := n; i > 0; i -= 2 {
+		if result != "" {
 			result += ", "
 		}
-		result += intToString(i)
+		result += string('0' + rune(i))
 	}
-	result += "!"
+
+	if result != "" {
+		result += ", "
+	}
+	result += "0!"
+
 	return result
 }
