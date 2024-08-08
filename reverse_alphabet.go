@@ -1,3 +1,5 @@
+package sprint
+
 func ReverseAlphabet(step int) string {
 	if step <= 0 {
 		step = 1
