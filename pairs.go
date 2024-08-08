@@ -4,7 +4,6 @@ import "fmt"
 
 func Pairs() string {
 	result := ""
-	var i, j int
 	for i := 0; i <= 98; i++ {
 		for j := i + 1; j <= 99; j++ {
 
