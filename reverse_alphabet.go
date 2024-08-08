@@ -7,7 +7,7 @@ func ReverseAlphabet(step int) string {
 	
 	result := ""
 
-	for i := 122; i >+ 97; i -= step {
+	for i := 122; i >+ 96; i -= step {
 		result += string(rune(i))
 	}
 	return result
