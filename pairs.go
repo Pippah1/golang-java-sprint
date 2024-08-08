@@ -7,13 +7,13 @@ func Pairs() string {
 	for i := 0; i <= 98; i++ {
 		for j := i + 1; j <= 99; j++ {
 
-			pair := fmt.Sprintf("%02d %02d", i, j)
+			formattedpair := fmt.Sprintf("%02d %02d", i, j)
 
 			if len(result) > 0 {
 				result += ", "
 			}
 		}
-		result += pair
+		result += formattedpair
 	}
 	return result
 }
