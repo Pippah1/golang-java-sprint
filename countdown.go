@@ -7,7 +7,7 @@ result := ""
 		if len(result) > 0 {
 			result += ", "
 		}
-
+		result += intToString(i)
 	}
 	result += "!"
 	return result
