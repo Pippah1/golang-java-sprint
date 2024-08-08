@@ -7,15 +7,17 @@ func SimpleStrToInt(s string) int {
 
 		char := s[i]
 
-		if char >= '0' && char < 10 {
+		if char >= '0' && char <= '9' {
 
 			digit := int(char - '0')
 
 			result = result*10 + digit
 		} else {
+
 			return 0
 		}
 
 	}
+
 	return result
 }
