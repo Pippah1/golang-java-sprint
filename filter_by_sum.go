@@ -7,10 +7,6 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 
 		sum := 0
 
-		if sum < limit {
-			return nil
-		}
-
 		for _, value := range subarray {
 			sum += value
 		}
@@ -18,6 +14,11 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 		if sum >= limit {
 			result = append(result, subarray)
 		}
+
+		if sum < limit {
+			return nil
+		}
+
 	}
 
 	return result
