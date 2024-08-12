@@ -4,6 +4,7 @@ package sprint
 // and ending with "0!".
 // It takes an integer n and returns a comma-separated string of numbers followed by "0!".
 func Countdown(n int) string {
+<<<<<<< HEAD
 	// Initialize an empty string to build the result
 	result := ""
 
@@ -25,5 +26,21 @@ func Countdown(n int) string {
 	result += "0!"
 
 	// Return the final countdown string
+=======
+	result := ""
+
+	for i := n; i > 0; i -= 2 {
+		if result != "" {
+			result += ", "
+		}
+		result += string('0' + rune(i))
+	}
+
+	if result != "" {
+		result += ", "
+	}
+	result += "0!"
+
+>>>>>>> refs/remotes/origin/main
 	return result
 }
