@@ -4,9 +4,7 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 	var result [][]int
 
 	for _, subarray := range arr {
-
 		sum := 0
-
 		for _, value := range subarray {
 			sum += value
 		}
@@ -14,7 +12,6 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 		if sum >= limit {
 			result = append(result, subarray)
 		}
-
 	}
 
 	return result
