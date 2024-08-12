@@ -27,10 +27,10 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
 	var a []float64
 
 	for i := 0; i < n; i++ {
-		for i < from || i > to {
+		if i < from || i > to {
 			a = append(a, arr[i])
 		}
 	}
 
-	return a //pls
+	return a
 }
