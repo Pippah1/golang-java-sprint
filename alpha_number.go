@@ -1,16 +1,29 @@
 package sprint
 
 func AlphaNumber(n int) string {
+	// Handle negative numbers
+	sign := ""
+	if n < 0 {
+		sign = "-"
+		n = -n
+	}
 
+	// Handle the case when n is 0
+	if n == 0 {
+		return "a"
+	}
+
+	// Initialize an empty result string
 	result := ""
 
-	if n < 0 {
-		result += "-"
-
+	// Convert the number to the corresponding letter sequence
+	for n > 0 {
+		digit := n % 10
+		letter := 'a' + rune(digit)
+		result = string(letter) + result
+		n /= 10
 	}
 
-	for i := 0; i < count; i++ {
-
-	}
-	return result
+	// Prepend the minus sign if the number was negative
+	return sign + result
 }
