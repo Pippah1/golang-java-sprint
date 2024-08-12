@@ -12,6 +12,10 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 		if sum >= limit {
 			result = append(result, subarray)
 		}
+
+		if len(result) == 0 {
+			return []([]int){}
+		}
 	}
 
 	return result
