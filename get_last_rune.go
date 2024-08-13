@@ -1,5 +1,5 @@
 package sprint
 
 func GetLastRune(s string) rune {
-	return rune(len(s) - 1)
+	return rune(s[len(s)-1])
 }
