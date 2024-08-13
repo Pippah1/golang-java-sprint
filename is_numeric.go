@@ -3,7 +3,7 @@ package sprint
 func IsNumeric(s string) bool {
 
 	for _, num := range s {
-		if !(num >= 0 && num <= 9) {
+		if !(num >= '0' && num <= '9') {
 			return false
 		}
 	}
