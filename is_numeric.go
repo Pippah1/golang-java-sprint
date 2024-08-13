@@ -7,5 +7,5 @@ func IsNumeric(s string) bool {
 			return false
 		}
 	}
-	return false
+	return true
 }
