@@ -17,7 +17,7 @@ func MakePoint(x, y float32, text string) Point {
 }
 
 func PointText(p Point) Point {
-	sen := fmt.Sprintf("Text at (%v, %v)\n", p.X, p.Y)
+	sen := fmt.Sprintf("Text at (%v, %v)", p.X, p.Y)
 	return Point{
 		X:    p.X,
 		Y:    p.Y,
