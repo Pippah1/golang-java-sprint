@@ -1,0 +1,13 @@
+package sprint
+
+func Sqrt(n int) int {
+
+	for i := 0; i*i <= n; i++ {
+		if i*i == n {
+			return i
+		}
+
+	}
+
+	return 0
+}
