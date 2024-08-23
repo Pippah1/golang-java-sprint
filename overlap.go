@@ -29,5 +29,8 @@ func Overlap(arr1, arr2 []int) []int {
 			j++
 		}
 	}
+	if len(result) == 0 {
+		return nil
+	}
 	return result
 }
