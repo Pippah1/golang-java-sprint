@@ -12,7 +12,7 @@ public class NumberPrinter {
 
         }
         if (a < 0) {
-            return "Negative numbers are not allowed";
+            result += "Negative numbers are not allowed";
         }
         return result;
     }
