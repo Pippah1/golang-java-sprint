@@ -9,7 +9,7 @@ public class BasicCalc {
        if (op == '+') {
         return a + b;
        }
-       if (op == '/') {
+       if (op == '/' && b != 0) {
         return a / b;
        }
        if (op == '*' && b != 0) {
