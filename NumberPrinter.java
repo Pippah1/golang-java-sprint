@@ -11,7 +11,7 @@ public class NumberPrinter {
             }
         }
         if (n < 0) {
-            result += "Negative numbers are not allowed";
+            result = "Negative numbers are not allowed";
         }
         return result;
     }
