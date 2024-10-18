@@ -17,7 +17,9 @@ public class BetweenLimits {
 
       var result = "";
 
-      for (char r = start++; r < end; r++) {
+      start++;
+
+      for (char r = start; r < end; r++) {
 		
 		result += r;
 	}
