@@ -2,17 +2,15 @@ package sprint;
 
 public class NumberPrinter {
 
-    public String printNums(int n) {
-        String result = "";
+    public void printNums(int n) {
 
         if (n >= 0) {
             for (int r = 0; r < n; r++) {
-                result += r;
+                System.out.println(r);
             }
         }
         if (n < 0) {
-            result = "Negative numbers are not allowed";
+            System.out.println("Negative numbers are not allowed");
         }
-        return result;
     }
 }
