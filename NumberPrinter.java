@@ -2,16 +2,16 @@ package sprint;
 
 public class NumberPrinter {
 
-    public String printNums(int a) {
+    public String printNums(int n) {
         var result = "";
 
-        if (a > 0) {
-        for (var r = 0; r < a; r++) {
+        if (n > 0) {
+        for (var r = 0; r < n; r++) {
             result += r;
         }
 
         }
-        if (a < 0) {
+        if (n < 0) {
             result += "Negative numbers are not allowed";
         }
         return result;
