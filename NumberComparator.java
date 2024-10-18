@@ -11,7 +11,7 @@ public class NumberComparator {
             return "Float";
         }
 
-        return "Even";
+        return "Same";
     }
 
 }
