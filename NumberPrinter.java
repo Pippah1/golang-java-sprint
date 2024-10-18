@@ -6,7 +6,7 @@ public class NumberPrinter {
         var result = "";
 
         if (n >= 0) {
-            for (var r = 0; r < n; r++) {
+            for (int r = 0; r < n; r++) {
                 result += r;
             }
         }
