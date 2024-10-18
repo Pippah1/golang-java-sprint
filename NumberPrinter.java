@@ -3,7 +3,7 @@ package sprint;
 public class NumberPrinter {
 
     public String printNums(int n) {
-        var result = "";
+        String result = "";
 
         if (n >= 0) {
             for (int r = 0; r < n; r++) {
