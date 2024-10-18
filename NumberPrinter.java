@@ -5,7 +5,7 @@ public class NumberPrinter {
     public void printNums(int n) {
 
         if (n >= 0) {
-            for (int r = 0; r < n; r++) {
+            for (int r = 0; r <= n; r++) {
                 System.out.println(r);
             }
         }
