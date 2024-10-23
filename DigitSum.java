@@ -7,6 +7,9 @@ public class DigitSum {
         while (number > 0) {
             int digit = number % 10;
             sum += digit;
+            if (number <= 0) {
+                break;
+            }
         }
         return sum;
     }
