@@ -6,7 +6,7 @@ public class CharCounter {
         String lowInput = input.toLowerCase();
         
         for (int i = 0; i < lowInput.length(); i++) {
-            if (input.charAt(i) == Character.toLowerCase(target)) {
+            if (lowInput.charAt(i) == Character.toLowerCase(target)) {
                 count++;
             }
         }
