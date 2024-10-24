@@ -6,6 +6,6 @@ public class GCDCalculator {
         if (b == 0) {
             return a;
         }
-        return gcd(a, b);
+        return gcd(b, a % b);
     }
 }
