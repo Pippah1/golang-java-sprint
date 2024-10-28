@@ -6,6 +6,11 @@ public class ArrayAdder {
         int a2 = arr2.length;
 
         int [] concated = new int[a2 + a1];
+
+        for (int i = 0; i < concated.length; i++) {
+            concated [i] = i + 1;
+        }
+
         return concated;
     }
 }
