@@ -7,6 +7,9 @@ public class ArrayAdder {
 
         int [] result = new int[a2 + a1];
 
+        System.arraycopy(arr1, 0, result, 0, a1);
+        System.arraycopy(arr2, 0, result, a1, a2);
+
         return result;
     }
 }
