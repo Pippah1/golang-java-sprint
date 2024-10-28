@@ -11,7 +11,7 @@ public class ListManipulator {
         if (list.isEmpty() == false) {
             
             list.removeLast();
-            list.add("The size of the list is " + listSize);
+            list.add("The size of the list is" + listSize);
             list.add("last");
             list.add(0, "first");
         }
