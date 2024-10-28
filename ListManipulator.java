@@ -8,10 +8,6 @@ public class ListManipulator {
 
         int listSize = list.size();
 
-        if (list.isEmpty() == true) {
-            list.add("first");
-        }
-
         if (list.isEmpty() == false) {
             
             list.removeLast();
