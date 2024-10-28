@@ -9,7 +9,7 @@ public class ListManipulator {
         List<String> modList = new ArrayList<>();
 
         if (modList.isEmpty() == true) {
-            modList.add("1");
+            modList.add("first");
         }
 
 
