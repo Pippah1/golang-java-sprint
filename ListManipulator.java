@@ -10,14 +10,14 @@ public class ListManipulator {
         List<String> modList = new ArrayList<>();
         int listSize = modList.size();
 
-        if (modList.isEmpty() == true) {
-            modList.add("first");
-        }
-
         if (modList.isEmpty() == false) {
             modList.removeLast();
             modList.add("The size of the list is " + listSize);
 
+        }
+
+        if (modList.isEmpty() == true) {
+            modList.add("first");
         }
 
         return modList;
