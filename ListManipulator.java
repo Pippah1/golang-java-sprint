@@ -1,27 +1,28 @@
 package sprint;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public class ListManipulator {
 
     public List<String> manipulateList(List<String> list) {
 
-        List<String> modList = new ArrayList<>();
-        int listSize = modList.size();
+        int listSize = list.size();
 
-        
-            modList.removeLast();
-            modList.add("The size of the list is " + listSize);
-            modList.add("last");
-            modList.add(0, "first");
-        
+        if (list.isEmpty() == true) {
+            list.add("first");
+        }
 
-        return modList;
+        if (list.isEmpty() == false) {
+            
+            list.removeLast();
+            list.add("The size of the list is " + listSize);
+            list.add("last");
+            list.add(0, "first");
+        }
+
+        return list;
     }
 
 }
 
-//       if (modList.isEmpty() == true) {
-   // modList.add("first");
-//}
+
