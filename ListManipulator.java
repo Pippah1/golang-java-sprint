@@ -14,9 +14,9 @@ public class ListManipulator {
             list.set(list.size() - 1, "The size of the list is " + list.size());
         }
 
-            list.add("last");
+        list.add("last");
 
-            list.add(0, "first");
+        list.set(0, "first");
 
         return list;
     }
