@@ -6,7 +6,7 @@ public class ListManipulator {
 
     public List<String> manipulateList(List<String> list) {
 
-        int listSize = list.size() + 2;
+        int listSize = list.size();
 
         if (list.isEmpty() == true) {
             list.add("" + listSize);
