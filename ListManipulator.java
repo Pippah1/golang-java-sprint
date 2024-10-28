@@ -6,6 +6,10 @@ public class ListManipulator {
 
     public List<String> manipulateList(List<String> list) {
 
+        if (list.isEmpty()) {
+            list.add(null);
+        }
+
         if (!list.isEmpty()) {
             
             list.removeLast();
