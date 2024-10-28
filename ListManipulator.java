@@ -8,9 +8,9 @@ public class ListManipulator {
 
         int listSize = list.size();
 
-        if (list.isEmpty() == true) {
-            list.add("" + listSize);
-        }
+        //if (list.isEmpty() == true) {
+        //    list.add("" + listSize);
+        //}
 
         if (list.isEmpty() == false) {
             
