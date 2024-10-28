@@ -15,7 +15,7 @@ public class ListManipulator {
         }
 
         if (modList.isEmpty() == false) {
-            modList.remove(list.size() - 1);
+            modList.removeLast();
             modList.add("The size of the list is " + listSize);
 
         }
