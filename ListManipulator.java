@@ -7,7 +7,7 @@ public class ListManipulator {
     public List<String> manipulateList(List<String> list) {
 
         if (!list.isEmpty()) {
-            list.removeLast()
+            list.removeLast();
         }
 
         if (!list.isEmpty()) {
