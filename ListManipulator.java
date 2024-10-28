@@ -7,10 +7,10 @@ public class ListManipulator {
     public List<String> manipulateList(List<String> list) {
 
         if (list.isEmpty()) {
-            list.add(null);
+            list.add("1");
         }
 
-        if (!list.isEmpty()) {
+        else {
             
             list.removeLast();
 
