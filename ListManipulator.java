@@ -13,14 +13,15 @@ public class ListManipulator {
         if (modList.isEmpty() == false) {
             modList.removeLast();
             modList.add("The size of the list is " + listSize);
-
-        }
-
-        if (modList.isEmpty() == true) {
-            modList.add("first");
+            modList.add("last");
+            modList.add(0, "first");
         }
 
         return modList;
     }
 
 }
+
+//       if (modList.isEmpty() == true) {
+   // modList.add("first");
+//}
