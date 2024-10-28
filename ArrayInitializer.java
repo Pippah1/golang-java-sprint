@@ -8,8 +8,8 @@ public class ArrayInitializer {
 
         int[] array = new int[max];
 
-        for (int i = 1; i < max; i++) {
-            array [i] = i;
+        for (int i = 0; i < max; i++) {
+            array [i] = i + 1;
         }
 
         return array;
