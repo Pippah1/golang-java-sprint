@@ -11,7 +11,7 @@ public class ArrayFilter {
             for (int num : subarray) {
                 sum += num;
             }
-            if (value >= sum) {
+            if (value <= sum) {
                 count++;
             }
         }
@@ -24,7 +24,7 @@ public class ArrayFilter {
             for(int num : subarray) {
                 sum += num;
             }
-            if (value >= sum) {
+            if (value <= sum) {
                 result[index++] = subarray;
             }
         }
