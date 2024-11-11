@@ -1,26 +1,28 @@
 package sprint;
 
 import java.util.ArrayList;
+import java.util.List;
 
 public class Combinations {
-    public ArrayList<String> combN(String[] args) {
-
-        int n = args.length;
-
+    public List<String> combN(int n) {
+        List<String> result = new ArrayList<String>();
         if (n <= 0) {
-            return new ArrayList<String>();
+            return new ArrayList<>();
         }
+        generateCombinations(result, new StringBuilder(), 0, n);
+        return result;
+    }
 
-        ArrayList<String> cars = new ArrayList<String>();
-
-
-	    //for (int i = 0; i <= 7; i++) {
-	    	///for (int j = i + 1; j <= 8; j++) {
-	    		//for (int k = j + 1; k <= 9; k++) {
-                    
-	    		//}
-	    	///}
-    	//}
-        return cars;
+    public void generateCombinations(List<String>result, StringBuilder current, int start, int n) {
+        if (current.length() == n) {
+            result.add(current.toString());
+            return;
+        }
+        
+        for (int i = start; i <= 9; i++) {
+            current.append(i);
+            generateCombinations(result, current, i + 1, n);
+            current.deleteCharAt(current.length() - 1);
+        }
     }
 }
