@@ -6,9 +6,9 @@ import java.util.stream.Collectors;
 public class EmailDomainExtractor {
     public List<String> extractDomains(List<String> emails) {
         List<String> result = emails.stream()
-                                            .filter(email -> email.split("@").length == 2)
-
-
+                                            .filter(email -> email.split("@").length == 2 && !email.split("@")[0].isEmpty())
+                                            
+                                            
                                             .collect(Collectors.toList());
         return result;
     }
