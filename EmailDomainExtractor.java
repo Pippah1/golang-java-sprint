@@ -7,8 +7,8 @@ public class EmailDomainExtractor {
     public List<String> extractDomains(List<String> emails) {
         List<String> result = emails.stream()
                                             .filter(email -> email.split("@").length == 2 && !email.split("@")[0].isEmpty())
-                                            .distinct()
                                             .map(email -> email.split("@")[1])
+                                            .distinct()
                                             .collect(Collectors.toList());
         return result;
     }
