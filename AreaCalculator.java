@@ -8,7 +8,8 @@ public class AreaCalculator {
 
     public static double calculateArea(double x, double y) {
         double Area = (x * y);
-        return Math.round((Area * 100) / 100);
+        double result = Math.round(Area * 100) / 100;
+        return result;
     }
 
     public static double calculateArea(double x, boolean isCircle) {
