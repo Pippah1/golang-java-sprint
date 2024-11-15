@@ -17,7 +17,7 @@ public class AreaCalculator {
             double Area = ((x * x) * Math.PI);
             return (Area * 100) / 100;
         } else {
-
+            isCircle = false;
             return (0 * 0);
         }
     }
