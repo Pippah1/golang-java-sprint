@@ -2,7 +2,7 @@ package sprint;
 
 public class AreaCalculator {
     public static double calculateArea(double x) {
-        double Area = Math.sqrt(x);
+        double Area = (x * x);
         return Math.round(Area);
     }
 
