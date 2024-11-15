@@ -9,10 +9,14 @@ public class DayChecker {
         int value = dayOfWeek.getValue();
 
         switch (value) {
-            case 6, 7:
+            case 7:
+            case 6:
                 return "Weekend";
 
-            case 1, 2, 4, 5:
+            case 5:
+            case 4:
+            case 2:
+            case 1:
                 return "Weekday";
         
             default:
