@@ -1,7 +1,7 @@
 package sprint;
 
 public class PalindromeChecker {
-    public boolean isPalindrome(String palindrome) {
+    public static boolean isPalindrome(String palindrome) {
         String revPalindrome = "";
         palindrome.replaceAll("[\\W_]+", "").toLowerCase().length();
         int strLength = palindrome.length();
