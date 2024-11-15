@@ -11,7 +11,7 @@ public class WordLengthAnalyzer {
 
 
         final Map<Integer, Integer> lengthAndCount = words.stream()
-                                                                        .collect(Collectors.groupingBy(String::length, TreeMap::new, Collectors.collectingAndThen(Collectors.counting(), Long::intValue)));
+                                                    .collect(Collectors.groupingBy(String::length, TreeMap::new, Collectors.collectingAndThen(Collectors.counting(), Long::intValue)));
         return lengthAndCount;
         
     }
