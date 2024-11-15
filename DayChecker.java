@@ -4,7 +4,7 @@ import java.time.DayOfWeek;
 import java.time.LocalDate;
 
 public class DayChecker {
-    public String checkDayType(LocalDate theDate){
+    public static String checkDayType(LocalDate theDate){
         DayOfWeek dayOfWeek = DayOfWeek.from(theDate);
         int value = dayOfWeek.getValue();
 
