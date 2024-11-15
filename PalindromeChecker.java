@@ -11,6 +11,9 @@ public class PalindromeChecker {
         if (palindrome == revPalindrome) {
             return true;
         }
-        return false;
+        if (palindrome != revPalindrome) {
+            return false;
+        }
+        return !palindrome.isEmpty();
     }
 }
