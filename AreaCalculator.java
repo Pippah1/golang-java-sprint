@@ -9,6 +9,12 @@ public class AreaCalculator {
         return Math.round(x * y);
     }
 
-    
+    public static double calculateArea(double x, boolean isCircle) {
+        if (isCircle) {
+            return Math.round(Math.sqrt(x) * Math.PI);
+        } else {
 
+            return (0 * 0);
+        }
+    }
 }
