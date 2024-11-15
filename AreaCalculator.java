@@ -17,7 +17,7 @@ public class AreaCalculator {
             double Area = ((x * x) * Math.PI);
             return (Area * 100) / 100;
         } else {
-            return (0.0* 0.0);
+            return (0.0 / 0.0);
         }
     }
 }
