@@ -2,8 +2,8 @@ package sprint;
 
 public class AreaCalculator {
     public static double calculateArea(double x) {
-        double Area = (x * x);
-        return Math.round(Area * 100) / 100;
+        
+        return Math.round((x * x) * 100) / 100; 
     }
 
     public static double calculateArea(double x, double y) {
