@@ -3,18 +3,18 @@ package sprint;
 public class AreaCalculator {
     public static double calculateArea(double x) {
         double Area = (x * x);
-        return Math.round(Area);
+        return Math.round(Area * 100) / 100;
     }
 
     public static double calculateArea(double x, double y) {
         double Area = (x * y);
-        return Math.round(Area);
+        return Math.round(Area * 100) / 100;
     }
 
     public static double calculateArea(double x, boolean isCircle) {
         if (isCircle) {
             double Area = (Math.sqrt(x) * Math.PI);
-            return Math.round(Area);
+            return Math.round(Area * 100) / 100;
         } else {
 
             return (0 * 0);
