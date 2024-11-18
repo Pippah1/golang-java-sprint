@@ -3,6 +3,10 @@ package sprint;
 public class RecursivePalindrome {
     public boolean isPalindrome(String str) {
 
+        if (str == null || str.isEmpty()) {
+            return true;
+        }
+
         str = str.replaceAll("[\\W_]+", "").toLowerCase();
 
         return isPalindromeHelper(str, 0, str.length() - 1);
