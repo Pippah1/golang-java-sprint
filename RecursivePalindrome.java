@@ -3,7 +3,11 @@ package sprint;
 public class RecursivePalindrome {
     public boolean isPalindrome(String str) {
 
-        if (str == null || str.isEmpty()) {
+        if (str == null) {
+            return false;
+        }
+
+        if (str.isEmpty()) {
             return true;
         }
 
@@ -18,7 +22,7 @@ public class RecursivePalindrome {
 
     private boolean isPalindromeHelper(String str, int start, int end) {
 
-        if (start <= end) {
+        if (start >= end) {
             return true;
         }
 
