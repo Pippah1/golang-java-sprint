@@ -9,7 +9,7 @@ public class Fibonacci {
         if (n == 1 || n == 0) {
             return n;
         }
-        return calculateFibonacci(n - 1) + (n - 2);
+        return calculateFibonacci(n - 1) + calculateFibonacci(n - 2);
     }
 
 }
