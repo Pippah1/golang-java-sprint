@@ -5,13 +5,29 @@ import java.util.List;
 
 public class PrimeFinder {
     public static List<Integer> findPrimesUpTo(Integer limit) {
-        List<Integer> Primes = new ArrayList<>();
+        List<Integer> primes = new ArrayList<>();
+
+        if (limit < 2) {
+            return primes;
+        }
 
         for (int i = 2; i <= limit; i++) {
-            if (i % 1 == 0 && i % i == 0 || i % 2 != 0 || i % 3 != 0) {
-                Primes.add(i);
+            if (isPrime(i)) {
+                primes.add(i);
             }
         }
-        return Primes;
+        return primes;
     }
+
+    private static boolean isPrime(int number) {
+        if (number <= 1) return false;
+    
+        for (int i = 2; i * i <= number; i++) {
+            if (number % i == 0) {
+                return false;
+            }
+        }
+        return true;  
+    }
+
 }
