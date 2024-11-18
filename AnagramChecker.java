@@ -13,10 +13,6 @@ public class AnagramChecker {
         Arrays.sort(a1);
         Arrays.sort(a2);
 
-        if (a1.equals(a2)) {
-            return true;
-        }
-
-        return false;
+        return Arrays.equals(a1, a2);
     }
 }
