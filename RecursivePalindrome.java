@@ -4,10 +4,14 @@ public class RecursivePalindrome {
     public boolean isPalindrome(String str) {
 
         if (str == null || str.isEmpty()) {
-            return true;
+            return false;
         }
 
         str = str.replaceAll("[\\W_]+", "").toLowerCase();
+
+        if (str.isEmpty()) {
+            return false;
+        }
 
         return isPalindromeHelper(str, 0, str.length() - 1);
     }
