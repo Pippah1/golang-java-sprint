@@ -8,8 +8,7 @@ public class WeekendCalculator {
     public static long countWeekendDays(LocalDate from, LocalDate to) {
 
         if (from.isAfter(to)) {
-            from = to;
-            to = from;
+            return 0;
         }
 
 
