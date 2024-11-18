@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class PrimeFinder {
-    public List<Integer> findPrimesUpTo(Integer limit) {
+    public static List<Integer> findPrimesUpTo(Integer limit) {
         List<Integer> Primes = new ArrayList<>();
 
         for (int i = 0; i <= limit; i++) {
