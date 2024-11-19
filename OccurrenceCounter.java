@@ -3,7 +3,15 @@ package sprint;
 public class OccurrenceCounter {
     public Integer countOccurrences(int[] arr, Integer element, Integer index) {
 
+        if (arr == null) {
+            return 0;
+        }
+
         if (index == arr.length) {
+            return 0;
+        }
+
+        if (index < 0) {
             return 0;
         }
 
